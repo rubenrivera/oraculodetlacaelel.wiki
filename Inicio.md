@@ -16,12 +16,25 @@ Algunos ciudadanos no participamos en asuntos cívicos porque no sabemos hacerlo
 - ¿será posible que el sitio sea atractivo tanto para los que se inician como para los expertos?
 - ¿cómo logramos que un sitio de esta naturaleza opere de forma transparente sin sesgos partidistas?
 
+# El nombre
+Hace varios años, buscando un modelo de rol, aprendí sobre Tlacaélel, un personaje de la historia mesoamericana. "Fue el autor intelectual de la reforma religiosa, ideológica e histórica más importante en la historia de los mexicas" <sup>1</sup>.
+
+Oráculo viene a propósito del "Oráculo de Delfos", el lugar donde Sócrates, el famoso griego quien vivió en Atenas en el 399 antes de Cristo, empezó a poner en práctica el método que se le atribuye, el "método socrático"<sup>2</sup>.
+
 # Estado actual
 
 Tanto la idea como este repositorio se encuentran en su fase inicial. Para la coordinación y seguimiento de actividades se ha creado el proyecto "[El comienzo][1]".
 
 # Cómo colaborar
+
 Véase [Cómo colaborar][2]
+
+# Citas
+
+- <sup>1</sup> [Tlacaélel][3]. Wikipedia en español, consultado el 26 de marzo de 2017.
+- <sup>2</sup> [Método socrático][4]. Wikipedia en españo, consultado el 26 de marzo de 2017.
 
 [1]: https://github.com/rubenrivera/oraculodetlacaelel/projects/1
 [2]: https://github.com/rubenrivera/oraculodetlacaelel/blob/master/CONTRIBUTING.md
+[3]: https://es.wikipedia.org/wiki/Tlaca%C3%A9lel
+[4]: https://es.wikipedia.org/wiki/M%C3%A9todo_socr%C3%A1tico
